@@ -7,12 +7,11 @@ Building a Reliable Predictive Model to Predict Employee Attrition
 
 No | Dataset | Information
 --- | --- | --- 
-1 | URL | https://www.kaggle.com/rushikeshghate/capstone-projectibm-employee-attrition-prediction?select=IBM+HR+Data+new.csv
-2 | Dataset Name | IBM Employee Attrition
-3 | File Type | csv file
-4 | Observation | 23,436
-5 | Features | 37
-6 | Data label |Staying employee as “Current Employee” while resigned employee as “Voluntary Resignation”.
+1 | Dataset Name | IBM Employee Attrition
+2 | File Type | csv file
+3 | Observation | 23,436
+4 | Features | 37
+5 | Data label |Staying employee as “Current Employee” while resigned employee as “Voluntary Resignation”.
 
 # Introduction
 ## Why is employee attrition an issue?
